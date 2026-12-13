@@ -65,6 +65,6 @@ name.fr = "Configuration de Nextcloud"
         [main.user_home.enable_user_home]
         ask.en = "Add the users' home directory in Nextcloud"
         ask.fr = "Ajouter le dossier personnel des utilisateurs dans Nextcloud"
-        help.en = "If enabled, each `/home/$user/Documents` directory will be added to their respective user's Nextcloud."
-        help.fr = "Si activé, le dossier `/home/$user/Documents` de chaque compte lui sera ajouté dans Nextcloud."
+        help.en = "If enabled, the `/home/$user/Documents` folder for each account will be added to Nextcloud."
+        help.fr = "Si activé, le dossier `/home/$user/Documents` de chaque compte sera ajouté dans Nextcloud."
         type = "boolean"

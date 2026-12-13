@@ -300,7 +300,7 @@ exec_occ config:system:set overwrite.cli.url --value="https://${domain}${path}"
 # MOUNT HOME FOLDERS AS EXTERNAL STORAGE
 #=================================================
 
-if ynh_app_upgrading_from_version_before 35.0.1~ynh2; then
+if ynh_app_upgrading_from_version_before 35.0.4~ynh1; then
     for user in $(ynh_user_list); do
         setfacl --recursive --remove g:$app,d:g:$app "/home/$user/" || true
     done

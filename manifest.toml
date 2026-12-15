@@ -5,7 +5,7 @@ name = "Nextcloud"
 description.en = "Online storage, file sharing platform and various other applications"
 description.fr = "Stockage en ligne, plateforme de partage de fichiers et diverses autres applications"
 
-version = "34.0.6~ynh1"
+version = "34.0.7~ynh1"
 
 maintainers = ["kay0u"]
 
@@ -61,12 +61,12 @@ ram.runtime = "512M"
     [resources.sources]
 
         [resources.sources.main]
-        url = 'https://download.nextcloud.com/server/releases/nextcloud-34.0.6.tar.bz2'
-        sha256 = '1ecede06e7be89388c8c117eb2b7fe27a8b5171d2f5a57c6bc3247281a566389'
+        url = 'https://download.nextcloud.com/server/releases/nextcloud-34.0.7.tar.bz2'
+        sha256 = '777636551dd3318c0be5b30635770aa4cac92d122b73ecfbf0b703cf7ec66c2f'
 
         [resources.sources.33]
-        url = 'https://download.nextcloud.com/server/releases/nextcloud-33.0.11.tar.bz2'
-        sha256 = '3260ed3fbc2d255ff5b416427c15320651eb7ebc1fa6c060e916ed9075221205'
+        url = 'https://download.nextcloud.com/server/releases/nextcloud-33.0.12.tar.bz2'
+        sha256 = '27e964f4d2b0e709cb377a65e0a9ee375e03fb96752215a5931aa6bc318b1e51'
 
         [resources.sources.32]
         url = 'https://download.nextcloud.com/server/releases/nextcloud-32.0.15.tar.bz2'

@@ -52,8 +52,19 @@ name.fr = "Configuration de Nextcloud"
     name.fr = "E-mails de transfert?"
 
         [main.forward_email.enable_forward_email]
-        ask.en = "Set YunoHost user's forward email instead of YunoHost user's main email?"
-        ask.fr = "Utiliser les e-mails de transfert des utilisateurs de YunoHost plutôt que les e-mails principaux ?"
+        ask.en = "Set YunoHost user's forward email instead of YunoHost user's main email"
+        ask.fr = "Utiliser les e-mails de transfert des utilisateurs de YunoHost plutôt que les e-mails principaux"
         type = "boolean"
         help.en = "If all your users have set up a forwarding email address and do not use the email addresses associated with their YunoHost accounts at all, you can configure Nextcloud to use the forwarding email addresses."
         help.fr = "Si tous vos utilisateurs ont paramétré un e-mail de transfert et n'utilisent pas du tout les e-mails de leur compte YunoHost, vous pouvez configurer Nextcloud pour qu'il utilise les e-mails de transfert."
+
+    [main.user_home]
+    name.en = "Users' home directory in Nextcloud"
+    name.fr = "Dossier personnel des utilisateurs dans Nextcloud"
+
+        [main.user_home.enable_user_home]
+        ask.en = "Add the users' home directory in Nextcloud"
+        ask.fr = "Ajouter le dossier personnel des utilisateurs dans Nextcloud"
+        help.en = "If enabled, the `/home/$user/Documents` folder for each account will be added to Nextcloud."
+        help.fr = "Si activé, le dossier `/home/$user/Documents` de chaque compte sera ajouté dans Nextcloud."
+        type = "boolean"

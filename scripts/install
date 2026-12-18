@@ -129,22 +129,6 @@ ynh_safe_rm "$install_dir/config.json"
 exec_occ ldap:test-config "$ldap_config_prefix" || ynh_die "An error occured during LDAP configuration"
 
 #=================================================
-# MOUNT HOME FOLDERS AS EXTERNAL STORAGE
-#=================================================
-
-# Define a function to add an external storage
-# Create the external storage for the given folders and enable sharing
-create_external_storage() {
-  local mount_dir="$1"
-  local mount_name="$2"
-  local mount_id=`exec_occ files_external:create --output=json \
-      "$mount_name" 'local' 'null::null' -c "datadir=$mount_dir" || true`
-  ! [[ $mount_id =~ ^[0-9]+$ ]] \
-      && ynh_print_warn "Unable to create external storage" \
-      || exec_occ files_external:option "$mount_id" enable_sharing true
-}
-
-#=================================================
 # ALLOW USERS TO DISCONNECT FROM NEXTCLOUD
 #=================================================
 
